@@ -1,0 +1,9 @@
+source;share/mdm_bringup/hook/pythonpath.ps1
+source;share/mdm_bringup/hook/pythonpath.dsv
+source;share/mdm_bringup/hook/pythonpath.sh
+source;share/mdm_bringup/hook/ament_prefix_path.ps1
+source;share/mdm_bringup/hook/ament_prefix_path.dsv
+source;share/mdm_bringup/hook/ament_prefix_path.sh
+source;../../build/mdm_bringup/share/mdm_bringup/hook/pythonpath_develop.ps1
+source;../../build/mdm_bringup/share/mdm_bringup/hook/pythonpath_develop.dsv
+source;../../build/mdm_bringup/share/mdm_bringup/hook/pythonpath_develop.sh

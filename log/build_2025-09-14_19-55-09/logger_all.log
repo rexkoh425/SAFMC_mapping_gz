@@ -1,0 +1,192 @@
+[0.099s] [34mcolcon[0m [1;30mDEBUG[0m [32mCommand line arguments: ['/home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/colcon', 'build', '--symlink-install', '--cmake-args', '-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DPython_FIND_VIRTUALENV=ONLY', '-DPython3_FIND_VIRTUALENV=ONLY'][0m
+[0.099s] [34mcolcon[0m [1;30mDEBUG[0m [32mParsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=24, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DPython_FIND_VIRTUALENV=ONLY', '-DPython3_FIND_VIRTUALENV=ONLY'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x799b05e0b740>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x799b05e0b620>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x799b05e0b620>>)[0m
+[0.113s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) check parameters
+[0.113s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) check parameters
+[0.113s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) check parameters
+[0.113s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) check parameters
+[0.113s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) discover
+[0.113s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) discover
+[0.113s] [34mcolcon.colcon_core.package_discovery[0m [1;30mINFO[0m Crawling recursively for packages in '/home/rexkoh425/gazebo-slam-prototype'
+[0.113s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.113s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore'
+[0.113s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore_ament_install'
+[0.113s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_pkg']
+[0.113s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_pkg'
+[0.113s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_meta']
+[0.113s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_meta'
+[0.113s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ros']
+[0.113s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ros'
+[0.123s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['cmake', 'python']
+[0.123s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'cmake'
+[0.123s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python'
+[0.123s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['python_setup_py']
+[0.123s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python_setup_py'
+[0.123s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.123s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extension 'ignore'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) ignored
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extension 'ignore'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) ignored
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extension 'ignore'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) ignored
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws) by extensions ['ignore', 'ignore_ament_install']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws) by extension 'ignore'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws) by extension 'ignore_ament_install'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws) by extensions ['colcon_pkg']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws) by extension 'colcon_pkg'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws) by extensions ['colcon_meta']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws) by extension 'colcon_meta'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws) by extensions ['ros']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws) by extension 'ros'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws) by extensions ['cmake', 'python']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws) by extension 'cmake'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws) by extension 'python'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws) by extensions ['python_setup_py']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws) by extension 'python_setup_py'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src) by extensions ['ignore', 'ignore_ament_install']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src) by extension 'ignore'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src) by extension 'ignore_ament_install'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src) by extensions ['colcon_pkg']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src) by extension 'colcon_pkg'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src) by extensions ['colcon_meta']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src) by extension 'colcon_meta'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src) by extensions ['ros']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src) by extension 'ros'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src) by extensions ['cmake', 'python']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src) by extension 'cmake'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src) by extension 'python'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src) by extensions ['python_setup_py']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src) by extension 'python_setup_py'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_bringup) by extension 'ignore'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_bringup) by extension 'ignore_ament_install'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_bringup) by extensions ['colcon_pkg']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_bringup) by extension 'colcon_pkg'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_bringup) by extensions ['colcon_meta']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_bringup) by extension 'colcon_meta'
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_bringup) by extensions ['ros']
+[0.124s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_bringup) by extension 'ros'
+[0.125s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'mdm_ws/src/mdm_bringup' with type 'ros.catkin' and name 'mdm_bringup'[0m
+[0.125s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_control) by extensions ['ignore', 'ignore_ament_install']
+[0.125s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_control) by extension 'ignore'
+[0.125s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_control) by extension 'ignore_ament_install'
+[0.125s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_control) by extensions ['colcon_pkg']
+[0.125s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_control) by extension 'colcon_pkg'
+[0.125s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_control) by extensions ['colcon_meta']
+[0.125s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_control) by extension 'colcon_meta'
+[0.125s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_control) by extensions ['ros']
+[0.125s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_control) by extension 'ros'
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'mdm_ws/src/mdm_control' with type 'ros.catkin' and name 'mdm_control'[0m
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_description) by extensions ['ignore', 'ignore_ament_install']
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_description) by extension 'ignore'
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_description) by extension 'ignore_ament_install'
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_description) by extensions ['colcon_pkg']
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_description) by extension 'colcon_pkg'
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_description) by extensions ['colcon_meta']
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_description) by extension 'colcon_meta'
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_description) by extensions ['ros']
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_description) by extension 'ros'
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'mdm_ws/src/mdm_description' with type 'ros.catkin' and name 'mdm_description'[0m
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_mapping) by extensions ['ignore', 'ignore_ament_install']
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_mapping) by extension 'ignore'
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_mapping) by extension 'ignore_ament_install'
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_mapping) by extensions ['colcon_pkg']
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_mapping) by extension 'colcon_pkg'
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_mapping) by extensions ['colcon_meta']
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_mapping) by extension 'colcon_meta'
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_mapping) by extensions ['ros']
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(mdm_ws/src/mdm_mapping) by extension 'ros'
+[0.126s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'mdm_ws/src/mdm_mapping' with type 'ros.catkin' and name 'mdm_mapping'[0m
+[0.126s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) using defaults
+[0.126s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) discover
+[0.126s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) using defaults
+[0.126s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) discover
+[0.126s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) using defaults
+[0.132s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_control' build argument 'cmake_args' from command line to '['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DPython_FIND_VIRTUALENV=ONLY', '-DPython3_FIND_VIRTUALENV=ONLY']'
+[0.132s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_control' build argument 'cmake_target' from command line to 'None'
+[0.132s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.132s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.132s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.132s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.132s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.132s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.132s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.132s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'mdm_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rexkoh425/gazebo-slam-prototype/build/mdm_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DPython_FIND_VIRTUALENV=ONLY', '-DPython3_FIND_VIRTUALENV=ONLY'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rexkoh425/gazebo-slam-prototype/install/mdm_control', 'merge_install': False, 'path': '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_control', 'symlink_install': True, 'test_result_base': None}[0m
+[0.132s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_description' build argument 'cmake_args' from command line to '['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DPython_FIND_VIRTUALENV=ONLY', '-DPython3_FIND_VIRTUALENV=ONLY']'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_description' build argument 'cmake_target' from command line to 'None'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'mdm_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rexkoh425/gazebo-slam-prototype/build/mdm_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DPython_FIND_VIRTUALENV=ONLY', '-DPython3_FIND_VIRTUALENV=ONLY'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rexkoh425/gazebo-slam-prototype/install/mdm_description', 'merge_install': False, 'path': '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_description', 'symlink_install': True, 'test_result_base': None}[0m
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_mapping' build argument 'cmake_args' from command line to '['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DPython_FIND_VIRTUALENV=ONLY', '-DPython3_FIND_VIRTUALENV=ONLY']'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_mapping' build argument 'cmake_target' from command line to 'None'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_mapping' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_mapping' build argument 'cmake_clean_cache' from command line to 'False'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_mapping' build argument 'cmake_clean_first' from command line to 'False'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_mapping' build argument 'cmake_force_configure' from command line to 'False'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_mapping' build argument 'ament_cmake_args' from command line to 'None'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_mapping' build argument 'catkin_cmake_args' from command line to 'None'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_mapping' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'mdm_mapping' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rexkoh425/gazebo-slam-prototype/build/mdm_mapping', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DPython_FIND_VIRTUALENV=ONLY', '-DPython3_FIND_VIRTUALENV=ONLY'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rexkoh425/gazebo-slam-prototype/install/mdm_mapping', 'merge_install': False, 'path': '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_mapping', 'symlink_install': True, 'test_result_base': None}[0m
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_bringup' build argument 'cmake_args' from command line to '['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DPython_FIND_VIRTUALENV=ONLY', '-DPython3_FIND_VIRTUALENV=ONLY']'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_bringup' build argument 'cmake_target' from command line to 'None'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mdm_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.133s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'mdm_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rexkoh425/gazebo-slam-prototype/build/mdm_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DPython_FIND_VIRTUALENV=ONLY', '-DPython3_FIND_VIRTUALENV=ONLY'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rexkoh425/gazebo-slam-prototype/install/mdm_bringup', 'merge_install': False, 'path': '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_bringup', 'symlink_install': True, 'test_result_base': None}[0m
+[0.133s] [34mcolcon.colcon_core.executor[0m [1;30mINFO[0m Executing jobs using 'parallel' executor
+[0.133s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete[0m
+[0.134s] [34mcolcon.colcon_ros.task.catkin.build[0m [1;30mINFO[0m Building ROS package in '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_control' with build type 'catkin'
+[0.134s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_control'
+[0.136s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.136s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.136s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.138s] [34mcolcon.colcon_ros.task.catkin.build[0m [1;30mINFO[0m Building ROS package in '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_description' with build type 'catkin'
+[0.138s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_description'
+[0.138s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.138s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.140s] [34mcolcon.colcon_ros.task.catkin.build[0m [1;30mINFO[0m Building ROS package in '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_mapping' with build type 'catkin'
+[0.140s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_mapping'
+[0.140s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.140s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.145s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/rexkoh425/gazebo-slam-prototype/build/mdm_control': CONDA_ENV_SHLVL_2_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_3_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_4_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_5_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_6_PIXI_PROMPT=(robostack:jazzy) PIXI_PROMPT=(robostack:jazzy) PS1=(robostack:jazzy) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/cmake /home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_control -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DPython_FIND_VIRTUALENV=ONLY -DPython3_FIND_VIRTUALENV=ONLY -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/rexkoh425/gazebo-slam-prototype/install/mdm_control[0m
+[0.147s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/rexkoh425/gazebo-slam-prototype/build/mdm_description': CONDA_ENV_SHLVL_2_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_3_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_4_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_5_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_6_PIXI_PROMPT=(robostack:jazzy) PIXI_PROMPT=(robostack:jazzy) PS1=(robostack:jazzy) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/cmake /home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_description -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DPython_FIND_VIRTUALENV=ONLY -DPython3_FIND_VIRTUALENV=ONLY -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/rexkoh425/gazebo-slam-prototype/install/mdm_description[0m
+[0.152s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(mdm_control)
+[0.153s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/rexkoh425/gazebo-slam-prototype/build/mdm_mapping': CONDA_ENV_SHLVL_2_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_3_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_4_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_5_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_6_PIXI_PROMPT=(robostack:jazzy) PIXI_PROMPT=(robostack:jazzy) PS1=(robostack:jazzy) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/cmake /home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_mapping -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DPython_FIND_VIRTUALENV=ONLY -DPython3_FIND_VIRTUALENV=ONLY -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/rexkoh425/gazebo-slam-prototype/install/mdm_mapping[0m
+[0.153s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/rexkoh425/gazebo-slam-prototype/build/mdm_control' returned '1': CONDA_ENV_SHLVL_2_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_3_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_4_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_5_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_6_PIXI_PROMPT=(robostack:jazzy) PIXI_PROMPT=(robostack:jazzy) PS1=(robostack:jazzy) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/cmake /home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_control -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DPython_FIND_VIRTUALENV=ONLY -DPython3_FIND_VIRTUALENV=ONLY -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/rexkoh425/gazebo-slam-prototype/install/mdm_control[0m
+[0.155s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/rexkoh425/gazebo-slam-prototype/install/mdm_control' for CMake module files
+[0.155s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/rexkoh425/gazebo-slam-prototype/install/mdm_control' for CMake config files
+[0.155s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/rexkoh425/gazebo-slam-prototype/install/mdm_control/bin'
+[0.155s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/rexkoh425/gazebo-slam-prototype/install/mdm_control/lib/pkgconfig/mdm_control.pc'
+[0.156s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/rexkoh425/gazebo-slam-prototype/install/mdm_control/lib/python3.12/site-packages'
+[0.156s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/rexkoh425/gazebo-slam-prototype/install/mdm_control/bin'
+[0.157s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/rexkoh425/gazebo-slam-prototype/install/mdm_control/share/mdm_control/package.ps1'
+[0.157s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/rexkoh425/gazebo-slam-prototype/install/mdm_control/share/mdm_control/package.dsv'
+[0.157s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/rexkoh425/gazebo-slam-prototype/install/mdm_control/share/mdm_control/package.sh'
+[0.157s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/rexkoh425/gazebo-slam-prototype/install/mdm_control/share/mdm_control/package.bash'
+[0.158s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/rexkoh425/gazebo-slam-prototype/install/mdm_control/share/mdm_control/package.zsh'
+[0.158s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/rexkoh425/gazebo-slam-prototype/install/mdm_control/share/colcon-core/packages/mdm_control)
+[2.793s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mclosing loop[0m
+[2.793s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mloop closed[0m
+[2.793s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete finished with '1'[0m
+[2.794s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoining thread[0m
+[2.794s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoined thread[0m
+[2.794s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/rexkoh425/gazebo-slam-prototype/install/local_setup.ps1'
+[2.795s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/rexkoh425/gazebo-slam-prototype/install/_local_setup_util_ps1.py'
+[2.795s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/rexkoh425/gazebo-slam-prototype/install/setup.ps1'
+[2.795s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/rexkoh425/gazebo-slam-prototype/install/local_setup.sh'
+[2.795s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/rexkoh425/gazebo-slam-prototype/install/_local_setup_util_sh.py'
+[2.796s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/rexkoh425/gazebo-slam-prototype/install/setup.sh'
+[2.796s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/rexkoh425/gazebo-slam-prototype/install/local_setup.bash'
+[2.796s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/rexkoh425/gazebo-slam-prototype/install/setup.bash'
+[2.796s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/rexkoh425/gazebo-slam-prototype/install/local_setup.zsh'
+[2.796s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/rexkoh425/gazebo-slam-prototype/install/setup.zsh'

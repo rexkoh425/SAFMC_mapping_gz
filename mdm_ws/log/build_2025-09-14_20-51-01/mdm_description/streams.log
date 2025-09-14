@@ -1,0 +1,43 @@
+[0.091s] Invoking command in '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/build/mdm_description': CONDA_ENV_SHLVL_2_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_3_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_4_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_5_PIXI_PROMPT=(robostack:jazzy) PIXI_PROMPT=(robostack:jazzy) PS1=(robostack:jazzy) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/cmake /home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description
+[0.174s] -- The C compiler identification is GNU 14.3.0
+[1.144s] -- The CXX compiler identification is GNU 14.3.0
+[1.989s] -- Detecting C compiler ABI info
+[2.085s] -- Detecting C compiler ABI info - done
+[2.095s] -- Check for working C compiler: /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/x86_64-conda-linux-gnu-cc - skipped
+[2.095s] -- Detecting C compile features
+[2.095s] -- Detecting C compile features - done
+[2.101s] -- Detecting CXX compiler ABI info
+[2.201s] -- Detecting CXX compiler ABI info - done
+[2.212s] -- Check for working CXX compiler: /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/x86_64-conda-linux-gnu-c++ - skipped
+[2.212s] -- Detecting CXX compile features
+[2.213s] -- Detecting CXX compile features - done
+[2.219s] -- Found ament_cmake: 2.5.4 (/home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/share/ament_cmake/cmake)
+[2.277s] -- Found Python3: /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/python3 (found version "3.12.11") found components: Interpreter
+[2.311s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.399s] -- Configuring done (2.3s)
+[2.401s] -- Generating done (0.0s)
+[2.402s] -- Build files have been written to: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/build/mdm_description
+[2.405s] Invoked command in '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/build/mdm_description' returned '0': CONDA_ENV_SHLVL_2_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_3_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_4_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_5_PIXI_PROMPT=(robostack:jazzy) PIXI_PROMPT=(robostack:jazzy) PS1=(robostack:jazzy) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/cmake /home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description
+[2.406s] Invoking command in '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/build/mdm_description': CONDA_ENV_SHLVL_2_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_3_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_4_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_5_PIXI_PROMPT=(robostack:jazzy) PIXI_PROMPT=(robostack:jazzy) PS1=(robostack:jazzy) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/cmake --build /home/rexkoh425/gazebo-slam-prototype/mdm_ws/build/mdm_description -- -j24 -l24
+[2.420s] Invoked command in '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/build/mdm_description' returned '0': CONDA_ENV_SHLVL_2_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_3_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_4_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_5_PIXI_PROMPT=(robostack:jazzy) PIXI_PROMPT=(robostack:jazzy) PS1=(robostack:jazzy) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/cmake --build /home/rexkoh425/gazebo-slam-prototype/mdm_ws/build/mdm_description -- -j24 -l24
+[2.424s] Invoking command in '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/build/mdm_description': CONDA_ENV_SHLVL_2_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_3_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_4_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_5_PIXI_PROMPT=(robostack:jazzy) PIXI_PROMPT=(robostack:jazzy) PS1=(robostack:jazzy) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/cmake --install /home/rexkoh425/gazebo-slam-prototype/mdm_ws/build/mdm_description
+[2.427s] -- Install configuration: ""
+[2.427s] -- Execute custom install script
+[2.428s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/mdm_description/models/drone_8tof/model.sdf
+[2.430s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/mdm_description/worlds/room_world.sdf
+[2.433s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/ament_index/resource_index/package_run_dependencies/mdm_description
+[2.436s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/ament_index/resource_index/parent_prefix_path/mdm_description
+[2.439s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/mdm_description/environment/ament_prefix_path.sh
+[2.441s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/mdm_description/environment/ament_prefix_path.dsv
+[2.444s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/mdm_description/environment/path.sh
+[2.446s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/mdm_description/environment/path.dsv
+[2.449s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/mdm_description/local_setup.bash
+[2.452s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/mdm_description/local_setup.sh
+[2.454s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/mdm_description/local_setup.zsh
+[2.457s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/mdm_description/local_setup.dsv
+[2.459s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/mdm_description/package.dsv
+[2.462s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/ament_index/resource_index/packages/mdm_description
+[2.466s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/mdm_description/cmake/mdm_descriptionConfig.cmake
+[2.468s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/mdm_description/cmake/mdm_descriptionConfig-version.cmake
+[2.471s] -- Symlinking: /home/rexkoh425/gazebo-slam-prototype/mdm_ws/install/mdm_description/share/mdm_description/package.xml
+[2.475s] Invoked command in '/home/rexkoh425/gazebo-slam-prototype/mdm_ws/build/mdm_description' returned '0': CONDA_ENV_SHLVL_2_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_3_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_4_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_5_PIXI_PROMPT=(robostack:jazzy) PIXI_PROMPT=(robostack:jazzy) PS1=(robostack:jazzy) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/cmake --install /home/rexkoh425/gazebo-slam-prototype/mdm_ws/build/mdm_description

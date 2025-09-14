@@ -1,0 +1,33 @@
+- topic_name: /clock
+  type: [rosgraph_msgs/msg/Clock, gz.msgs.Clock]
+  direction: GZ_TO_ROS
+- topic_name: /model/drone_1/cmd_vel
+  type: [geometry_msgs/msg/Twist, gz.msgs.Twist]
+  direction: ROS_TO_GZ
+- topic_name: /model/drone_1/pose
+  type: [geometry_msgs/msg/Pose, gz.msgs.Pose]
+  direction: GZ_TO_ROS
+- topic_name: /drone_1/tof_0/scan
+  type: [sensor_msgs/msg/LaserScan, gz.msgs.LaserScan]
+  direction: GZ_TO_ROS
+- topic_name: /drone_1/tof_1/scan
+  type: [sensor_msgs/msg/LaserScan, gz.msgs.LaserScan]
+  direction: GZ_TO_ROS
+- topic_name: /drone_1/tof_2/scan
+  type: [sensor_msgs/msg/LaserScan, gz.msgs.LaserScan]
+  direction: GZ_TO_ROS
+- topic_name: /drone_1/tof_3/scan
+  type: [sensor_msgs/msg/LaserScan, gz.msgs.LaserScan]
+  direction: GZ_TO_ROS
+- topic_name: /drone_1/tof_4/scan
+  type: [sensor_msgs/msg/LaserScan, gz.msgs.LaserScan]
+  direction: GZ_TO_ROS
+- topic_name: /drone_1/tof_5/scan
+  type: [sensor_msgs/msg/LaserScan, gz.msgs.LaserScan]
+  direction: GZ_TO_ROS
+- topic_name: /drone_1/tof_6/scan
+  type: [sensor_msgs/msg/LaserScan, gz.msgs.LaserScan]
+  direction: GZ_TO_ROS
+- topic_name: /drone_1/tof_7/scan
+  type: [sensor_msgs/msg/LaserScan, gz.msgs.LaserScan]
+  direction: GZ_TO_ROS

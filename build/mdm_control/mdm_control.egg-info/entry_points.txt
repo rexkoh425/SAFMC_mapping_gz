@@ -1,0 +1,2 @@
+[console_scripts]
+wander = mdm_control.wander:main

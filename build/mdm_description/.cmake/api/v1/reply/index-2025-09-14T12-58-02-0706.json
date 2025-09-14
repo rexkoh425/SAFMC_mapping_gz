@@ -1,0 +1,54 @@
+{
+	"cmake" : 
+	{
+		"generator" : 
+		{
+			"multiConfig" : false,
+			"name" : "Unix Makefiles"
+		},
+		"paths" : 
+		{
+			"cmake" : "/home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/cmake",
+			"cpack" : "/home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/cpack",
+			"ctest" : "/home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/ctest",
+			"root" : "/home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/share/cmake-4.1"
+		},
+		"version" : 
+		{
+			"isDirty" : false,
+			"major" : 4,
+			"minor" : 1,
+			"patch" : 1,
+			"string" : "4.1.1",
+			"suffix" : ""
+		}
+	},
+	"objects" : 
+	[
+		{
+			"jsonFile" : "codemodel-v2-7fcc05433f4a04a6e9a9.json",
+			"kind" : "codemodel",
+			"version" : 
+			{
+				"major" : 2,
+				"minor" : 8
+			}
+		}
+	],
+	"reply" : 
+	{
+		"client-colcon-cmake" : 
+		{
+			"codemodel-v2" : 
+			{
+				"jsonFile" : "codemodel-v2-7fcc05433f4a04a6e9a9.json",
+				"kind" : "codemodel",
+				"version" : 
+				{
+					"major" : 2,
+					"minor" : 8
+				}
+			}
+		}
+	}
+}

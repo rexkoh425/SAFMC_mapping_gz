@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/rexkoh425/gazebo-slam-prototype/build/mdm_description/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

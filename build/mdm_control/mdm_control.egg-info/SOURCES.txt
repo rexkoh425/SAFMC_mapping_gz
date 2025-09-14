@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+mdm_control/__init__.py
+mdm_control/wander.py
+mdm_control.egg-info/PKG-INFO
+mdm_control.egg-info/SOURCES.txt
+mdm_control.egg-info/dependency_links.txt
+mdm_control.egg-info/entry_points.txt
+mdm_control.egg-info/requires.txt
+mdm_control.egg-info/top_level.txt
+mdm_control.egg-info/zip-safe
+resource/mdm_control

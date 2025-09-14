@@ -1,0 +1,17 @@
+[0.358s] Invoking command in '/home/rexkoh425/gazebo-slam-prototype/build/mdm_control': CONDA_ENV_SHLVL_2_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_3_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_4_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_5_PIXI_PROMPT=(robostack:jazzy) PIXI_PROMPT=(robostack:jazzy) PS1=(robostack:jazzy) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/rexkoh425/gazebo-slam-prototype/build/mdm_control/prefix_override:/home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/rexkoh425/gazebo-slam-prototype/install/mdm_control/lib/python3.12/site-packages:${PYTHONPATH} /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/python3.12 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rexkoh425/gazebo-slam-prototype/build/mdm_control/build --no-deps symlink_data
+[0.464s] running develop
+[0.525s] running egg_info
+[0.530s] writing mdm_control.egg-info/PKG-INFO
+[0.531s] writing dependency_links to mdm_control.egg-info/dependency_links.txt
+[0.531s] writing entry points to mdm_control.egg-info/entry_points.txt
+[0.531s] writing requirements to mdm_control.egg-info/requires.txt
+[0.531s] writing top-level names to mdm_control.egg-info/top_level.txt
+[0.542s] reading manifest file 'mdm_control.egg-info/SOURCES.txt'
+[0.543s] writing manifest file 'mdm_control.egg-info/SOURCES.txt'
+[0.548s] running build_ext
+[0.548s] Creating /home/rexkoh425/gazebo-slam-prototype/install/mdm_control/lib/python3.12/site-packages/mdm-control.egg-link (link to .)
+[0.549s] Installing wander script to /home/rexkoh425/gazebo-slam-prototype/install/mdm_control/lib/mdm_control
+[0.549s] 
+[0.549s] Installed /home/rexkoh425/gazebo-slam-prototype/build/mdm_control
+[0.549s] running symlink_data
+[0.570s] Invoked command in '/home/rexkoh425/gazebo-slam-prototype/build/mdm_control' returned '0': CONDA_ENV_SHLVL_2_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_3_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_4_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_5_PIXI_PROMPT=(robostack:jazzy) PIXI_PROMPT=(robostack:jazzy) PS1=(robostack:jazzy) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/rexkoh425/gazebo-slam-prototype/build/mdm_control/prefix_override:/home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/rexkoh425/gazebo-slam-prototype/install/mdm_control/lib/python3.12/site-packages:${PYTHONPATH} /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/python3.12 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rexkoh425/gazebo-slam-prototype/build/mdm_control/build --no-deps symlink_data

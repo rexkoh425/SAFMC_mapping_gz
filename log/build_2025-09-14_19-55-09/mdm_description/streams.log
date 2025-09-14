@@ -1,0 +1,27 @@
+[0.008s] Invoking command in '/home/rexkoh425/gazebo-slam-prototype/build/mdm_description': CONDA_ENV_SHLVL_2_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_3_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_4_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_5_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_6_PIXI_PROMPT=(robostack:jazzy) PIXI_PROMPT=(robostack:jazzy) PS1=(robostack:jazzy) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/cmake /home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_description -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DPython_FIND_VIRTUALENV=ONLY -DPython3_FIND_VIRTUALENV=ONLY -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/rexkoh425/gazebo-slam-prototype/install/mdm_description
+[0.185s] -- The C compiler identification is GNU 14.3.0
+[1.240s] -- The CXX compiler identification is GNU 14.3.0
+[2.175s] -- Detecting C compiler ABI info
+[2.285s] -- Detecting C compiler ABI info - done
+[2.297s] -- Check for working C compiler: /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/x86_64-conda-linux-gnu-cc - skipped
+[2.298s] -- Detecting C compile features
+[2.298s] -- Detecting C compile features - done
+[2.307s] -- Detecting CXX compiler ABI info
+[2.423s] -- Detecting CXX compiler ABI info - done
+[2.434s] -- Check for working CXX compiler: /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/x86_64-conda-linux-gnu-c++ - skipped
+[2.434s] -- Detecting CXX compile features
+[2.435s] -- Detecting CXX compile features - done
+[2.454s] -- Found ament_cmake: 2.5.4 (/home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/share/ament_cmake/cmake)
+[2.515s] -- Found Python3: /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/python3 (found version "3.12.11") found components: Interpreter
+[2.639s] -- Configuring done (2.6s)
+[2.641s] -- Generating done (0.0s)
+[2.641s] [33mCMake Warning:
+[2.641s]   Manually-specified variables were not used by the project:
+[2.641s] 
+[2.641s]     CATKIN_INSTALL_INTO_PREFIX_ROOT
+[2.641s]     CATKIN_SYMLINK_INSTALL
+[2.641s]     CMAKE_EXPORT_COMPILE_COMMANDS
+[2.641s]     Python_FIND_VIRTUALENV
+[2.641s] 
+[2.641s] [0m
+[2.641s] -- Build files have been written to: /home/rexkoh425/gazebo-slam-prototype/build/mdm_description

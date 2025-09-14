@@ -1,0 +1,20 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Global Options:
+    Fixed Frame: map
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: Map
+      Enabled: true
+      Topic: /map
+    - Class: rviz_default_plugins/LaserScan
+      Name: Drone1 ToF0
+      Topic: /drone_1/tof_0/scan
+    - Class: rviz_default_plugins/LaserScan
+      Name: Drone2 ToF0
+      Topic: /drone_2/tof_0/scan
+    - Class: rviz_default_plugins/LaserScan
+      Name: Drone3 ToF0
+      Topic: /drone_3/tof_0/scan

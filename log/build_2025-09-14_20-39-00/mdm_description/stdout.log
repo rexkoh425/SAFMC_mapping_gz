@@ -1,0 +1,24 @@
+-- Found ament_cmake: 2.5.4 (/home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/rexkoh425/gazebo-slam-prototype/build/mdm_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/mdm_description/models/drone_8tof/model.sdf
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/mdm_description/worlds/room_world.sdf
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/ament_index/resource_index/package_run_dependencies/mdm_description
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/ament_index/resource_index/parent_prefix_path/mdm_description
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/mdm_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/mdm_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/mdm_description/environment/path.sh
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/mdm_description/environment/path.dsv
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/mdm_description/local_setup.bash
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/mdm_description/local_setup.sh
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/mdm_description/local_setup.zsh
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/mdm_description/local_setup.dsv
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/mdm_description/package.dsv
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/ament_index/resource_index/packages/mdm_description
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/mdm_description/cmake/mdm_descriptionConfig.cmake
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/mdm_description/cmake/mdm_descriptionConfig-version.cmake
+-- Symlinking: /home/rexkoh425/gazebo-slam-prototype/install/mdm_description/share/mdm_description/package.xml

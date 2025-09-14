@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+mdm_mapping/__init__.py
+mdm_mapping/mapper.py
+mdm_mapping/utils.py
+mdm_mapping.egg-info/PKG-INFO
+mdm_mapping.egg-info/SOURCES.txt
+mdm_mapping.egg-info/dependency_links.txt
+mdm_mapping.egg-info/entry_points.txt
+mdm_mapping.egg-info/requires.txt
+mdm_mapping.egg-info/top_level.txt
+mdm_mapping.egg-info/zip-safe
+params/mapper.yaml
+resource/mdm_mapping

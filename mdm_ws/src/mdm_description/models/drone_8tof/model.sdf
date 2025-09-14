@@ -1,0 +1,263 @@
+<?xml version="1.6"?>
+<sdf version="1.9">
+  <model name="drone_8tof">
+    <pose>0 0 0.1 0 0 0</pose>
+    <static>false</static>
+    <allow_auto_disable>false</allow_auto_disable>
+
+    <link name="base_link">
+      <pose>0 0 0.1 0 0 0</pose>
+      <inertial>
+        <mass>1.0</mass>
+        <inertia>
+          <ixx>0.02</ixx><iyy>0.02</iyy><izz>0.04</izz>
+          <ixy>0</ixy><ixz>0</ixz><iyz>0</iyz>
+        </inertia>
+      </inertial>
+      <collision name="base_collision">
+        <geometry><cylinder><radius>0.25</radius><length>0.05</length></cylinder></geometry>
+      </collision>
+      <visual name="base_visual">
+        <geometry><cylinder><radius>0.25</radius><length>0.05</length></cylinder></geometry>
+        <material><ambient>0.4 0.4 0.9 1</ambient></material>
+      </visual>
+    </link>
+
+    <link name="tof_link_0">
+      <pose>0 0 0.15 0 0 0.0</pose>
+      <sensor name="tof_0" type="lidar">
+        <update_rate>20</update_rate>
+        <topic>/DRONE_NAME/tof_0/scan</topic>
+        <lidar>
+          <scan>
+            <horizontal>
+              <samples>1</samples>
+              <resolution>1</resolution>
+              <min_angle>0</min_angle>
+              <max_angle>0</max_angle>
+            </horizontal>
+          </scan>
+          <range>
+            <min>0.05</min>
+            <max>6.0</max>
+            <resolution>0.01</resolution>
+          </range>
+          <noise>
+            <type>gaussian</type>
+            <mean>0.0</mean>
+            <stddev>0.01</stddev>
+          </noise>
+        </lidar>
+      </sensor>
+    </link>
+    <link name="tof_link_1">
+      <pose>0 0 0.15 0 0 0.7853981633974483</pose>
+      <sensor name="tof_1" type="lidar">
+        <update_rate>20</update_rate>
+        <topic>/DRONE_NAME/tof_1/scan</topic>
+        <lidar>
+          <scan>
+            <horizontal>
+              <samples>1</samples>
+              <resolution>1</resolution>
+              <min_angle>0</min_angle>
+              <max_angle>0</max_angle>
+            </horizontal>
+          </scan>
+          <range>
+            <min>0.05</min>
+            <max>6.0</max>
+            <resolution>0.01</resolution>
+          </range>
+          <noise>
+            <type>gaussian</type>
+            <mean>0.0</mean>
+            <stddev>0.01</stddev>
+          </noise>
+        </lidar>
+      </sensor>
+    </link>
+    <link name="tof_link_2">
+      <pose>0 0 0.15 0 0 1.5707963267948966</pose>
+      <sensor name="tof_2" type="lidar">
+        <update_rate>20</update_rate>
+        <topic>/DRONE_NAME/tof_2/scan</topic>
+        <lidar>
+          <scan>
+            <horizontal>
+              <samples>1</samples>
+              <resolution>1</resolution>
+              <min_angle>0</min_angle>
+              <max_angle>0</max_angle>
+            </horizontal>
+          </scan>
+          <range>
+            <min>0.05</min>
+            <max>6.0</max>
+            <resolution>0.01</resolution>
+          </range>
+          <noise>
+            <type>gaussian</type>
+            <mean>0.0</mean>
+            <stddev>0.01</stddev>
+          </noise>
+        </lidar>
+      </sensor>
+    </link>
+    <link name="tof_link_3">
+      <pose>0 0 0.15 0 0 2.356194490192345</pose>
+      <sensor name="tof_3" type="lidar">
+        <update_rate>20</update_rate>
+        <topic>/DRONE_NAME/tof_3/scan</topic>
+        <lidar>
+          <scan>
+            <horizontal>
+              <samples>1</samples>
+              <resolution>1</resolution>
+              <min_angle>0</min_angle>
+              <max_angle>0</max_angle>
+            </horizontal>
+          </scan>
+          <range>
+            <min>0.05</min>
+            <max>6.0</max>
+            <resolution>0.01</resolution>
+          </range>
+          <noise>
+            <type>gaussian</type>
+            <mean>0.0</mean>
+            <stddev>0.01</stddev>
+          </noise>
+        </lidar>
+      </sensor>
+    </link>
+    <link name="tof_link_4">
+      <pose>0 0 0.15 0 0 3.141592653589793</pose>
+      <sensor name="tof_4" type="lidar">
+        <update_rate>20</update_rate>
+        <topic>/DRONE_NAME/tof_4/scan</topic>
+        <lidar>
+          <scan>
+            <horizontal>
+              <samples>1</samples>
+              <resolution>1</resolution>
+              <min_angle>0</min_angle>
+              <max_angle>0</max_angle>
+            </horizontal>
+          </scan>
+          <range>
+            <min>0.05</min>
+            <max>6.0</max>
+            <resolution>0.01</resolution>
+          </range>
+          <noise>
+            <type>gaussian</type>
+            <mean>0.0</mean>
+            <stddev>0.01</stddev>
+          </noise>
+        </lidar>
+      </sensor>
+    </link>
+    <link name="tof_link_5">
+      <pose>0 0 0.15 0 0 3.9269908169872414</pose>
+      <sensor name="tof_5" type="lidar">
+        <update_rate>20</update_rate>
+        <topic>/DRONE_NAME/tof_5/scan</topic>
+        <lidar>
+          <scan>
+            <horizontal>
+              <samples>1</samples>
+              <resolution>1</resolution>
+              <min_angle>0</min_angle>
+              <max_angle>0</max_angle>
+            </horizontal>
+          </scan>
+          <range>
+            <min>0.05</min>
+            <max>6.0</max>
+            <resolution>0.01</resolution>
+          </range>
+          <noise>
+            <type>gaussian</type>
+            <mean>0.0</mean>
+            <stddev>0.01</stddev>
+          </noise>
+        </lidar>
+      </sensor>
+    </link>
+    <link name="tof_link_6">
+      <pose>0 0 0.15 0 0 4.71238898038469</pose>
+      <sensor name="tof_6" type="lidar">
+        <update_rate>20</update_rate>
+        <topic>/DRONE_NAME/tof_6/scan</topic>
+        <lidar>
+          <scan>
+            <horizontal>
+              <samples>1</samples>
+              <resolution>1</resolution>
+              <min_angle>0</min_angle>
+              <max_angle>0</max_angle>
+            </horizontal>
+          </scan>
+          <range>
+            <min>0.05</min>
+            <max>6.0</max>
+            <resolution>0.01</resolution>
+          </range>
+          <noise>
+            <type>gaussian</type>
+            <mean>0.0</mean>
+            <stddev>0.01</stddev>
+          </noise>
+        </lidar>
+      </sensor>
+    </link>
+    <link name="tof_link_7">
+      <pose>0 0 0.15 0 0 5.497787143782138</pose>
+      <sensor name="tof_7" type="lidar">
+        <update_rate>20</update_rate>
+        <topic>/DRONE_NAME/tof_7/scan</topic>
+        <lidar>
+          <scan>
+            <horizontal>
+              <samples>1</samples>
+              <resolution>1</resolution>
+              <min_angle>0</min_angle>
+              <max_angle>0</max_angle>
+            </horizontal>
+          </scan>
+          <range>
+            <min>0.05</min>
+            <max>6.0</max>
+            <resolution>0.01</resolution>
+          </range>
+          <noise>
+            <type>gaussian</type>
+            <mean>0.0</mean>
+            <stddev>0.01</stddev>
+          </noise>
+        </lidar>
+      </sensor>
+    </link>
+
+    <plugin filename="gz-sim-velocity-control-system" name="gz::sim::systems::VelocityControl">
+      <topic>/model/drone_8tof/cmd_vel</topic>
+      <velocity_p_gain>5.0</velocity_p_gain>
+      <angular_velocity_p_gain>5.0</angular_velocity_p_gain>
+      <use_velocity_limits>true</use_velocity_limits>
+      <max_linear_velocity>1.5</max_linear_velocity>
+      <max_angular_velocity>2.5</max_angular_velocity>
+      <linear_damping>2.0</linear_damping>
+      <angular_damping>2.0</angular_damping>
+    </plugin>
+
+    <plugin filename="gz-sim-pose-publisher-system" name="gz::sim::systems::PosePublisher">
+      <publish_link_pose>false</publish_link_pose>
+      <publish_nested_model_pose>false</publish_nested_model_pose>
+      <static_publisher>true</static_publisher>
+      <update_frequency>30</update_frequency>
+      <use_pose_vector_msg>false</use_pose_vector_msg>
+      <topic>/model/drone_8tof/pose</topic>
+    </plugin>
+  </model>
+</sdf>

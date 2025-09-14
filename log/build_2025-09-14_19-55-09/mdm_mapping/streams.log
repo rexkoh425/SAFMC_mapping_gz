@@ -1,0 +1,9 @@
+[0.013s] Invoking command in '/home/rexkoh425/gazebo-slam-prototype/build/mdm_mapping': CONDA_ENV_SHLVL_2_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_3_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_4_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_5_PIXI_PROMPT=(robostack:jazzy) CONDA_ENV_SHLVL_6_PIXI_PROMPT=(robostack:jazzy) PIXI_PROMPT=(robostack:jazzy) PS1=(robostack:jazzy) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/bin/cmake /home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_mapping -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DPython_FIND_VIRTUALENV=ONLY -DPython3_FIND_VIRTUALENV=ONLY -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/rexkoh425/gazebo-slam-prototype/install/mdm_mapping
+[0.013s] [33mCMake Warning:
+[0.013s]   Ignoring extra path from command line:
+[0.014s] 
+[0.014s]    "/home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_mapping"
+[0.014s] 
+[0.014s] [0m
+[0.014s] [0mCMake Error: The source directory "/home/rexkoh425/gazebo-slam-prototype/mdm_ws/src/mdm_mapping" does not appear to contain CMakeLists.txt.
+[0.014s] Specify --help for usage, or press the help button on the CMake GUI.[0m

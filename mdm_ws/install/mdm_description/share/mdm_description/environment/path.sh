@@ -1,0 +1,1 @@
+/home/rexkoh425/gazebo-slam-prototype/.pixi/envs/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh

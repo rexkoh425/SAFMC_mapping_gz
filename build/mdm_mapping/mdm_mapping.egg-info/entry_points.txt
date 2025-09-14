@@ -1,0 +1,2 @@
+[console_scripts]
+mapper = mdm_mapping.mapper:main
